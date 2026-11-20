@@ -1,0 +1,65 @@
+# ==========================================
+# Build & C++ artifacts
+# ==========================================
+Script/bin/*
+!Script/bin/.gitkeep
+Script/build/
+
+*.o
+*.d
+*.obj
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.gch
+*.pch
+compile_commands.json
+
+# ==========================================
+# Debug, profiling & crash logs
+# ==========================================
+*.log
+core
+vgcore.*
+gmon.out
+callgrind.out.*
+*.stackdump
+
+# ==========================================
+# Editor & IDE files
+# ==========================================
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+*~
+.clangd/
+.cache/
+
+# ==========================================
+# OS-specific files
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ==========================================
+# Temporary & backup files (Docs / Assets)
+# ==========================================
+*.tmp
+*.bak
+*.autosave
+~*.psd
+._*
