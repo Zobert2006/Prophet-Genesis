@@ -1,5 +1,6 @@
 #pragma once
 #include <cstdint>
+#include <string>
 
 struct BITMAPFILEHEADER //14B - Primo blocco
 {
@@ -25,8 +26,10 @@ struct BITMAPINFOHEADER //40B - Secondo blocco
     std::uint32_t biClrImportant;
 };
 
-struct bmpLoader //56B - Primo + Secondo. (in realtà 54B ma ci sono 2B di padding nel I°)
+struct BMPPACK //56B - Primo + Secondo. (in realtà 54B ma ci sono 2B di padding nel I°)
 {
     BITMAPFILEHEADER bmpFheader;
     BITMAPINFOHEADER bmpIheader;
 };
+
+BMPPACK loadBMP(std::string);
