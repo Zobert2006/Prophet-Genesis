@@ -1,6 +1,7 @@
 #pragma once
 #include <cstdint>
 #include <string>
+#include <vector>
 
 struct BITMAPFILEHEADER //14B - Primo blocco
 {
@@ -26,10 +27,19 @@ struct BITMAPINFOHEADER //40B - Secondo blocco
     std::uint32_t biClrImportant;
 };
 
+struct BMPCOLOR
+{
+    std::uint8_t b;
+    std::uint8_t g;
+    std::uint8_t r;
+    std::uint8_t a;
+};
+
 struct BMPPACK //56B - Primo + Secondo. (in realtà 54B ma ci sono 2B di padding nel I°)
 {
     BITMAPFILEHEADER bmpFheader;
     BITMAPINFOHEADER bmpIheader;
+    std::vector<BMPCOLOR> bmpPalette;
 };
 
 BMPPACK loadBMP(std::string);
